@@ -11,7 +11,7 @@ add_library(twoSum_lib src/twoSum.cpp)
 
 
 add_executable(test_twoSum src/test_twoSum.cpp)
-
+add_executable(test_smart_ptr src/test_smart_ptr.cpp)
 
 target_link_libraries(test_twoSum twoSum_lib)
 
